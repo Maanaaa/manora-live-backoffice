@@ -2,7 +2,6 @@ import { useState } from 'react';
 import { Link, useParams } from 'react-router';
 import { BatteryBadge, OnlineBadge, useNow } from '../components/Badges';
 import { CapabilityWidget } from '../components/CapabilityWidget';
-import { HistoryChart } from '../components/HistoryChart';
 import { PageHeader } from '../components/Layout';
 import { ErrorState, FormError, Loading } from '../components/States';
 import { api } from '../lib/api';
@@ -215,13 +214,6 @@ export function DevicePage() {
           </div>
         </section>
       )}
-
-      <section aria-labelledby="titre-historique">
-        <h2 id="titre-historique">Historique</h2>
-        <div className="card">
-          <HistoryChart device={device} />
-        </div>
-      </section>
     </>
   );
 }
