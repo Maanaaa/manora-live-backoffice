@@ -89,7 +89,7 @@ export function RuleForm({ initial, devices, editing, onSubmit, onCancel }: Prop
 
       <label className="field">
         <span>Nom</span>
-        <input value={draft.name} onChange={(e) => setDraft({ ...draft, name: e.target.value })} placeholder="Porte ouverte le soir" />
+        <input value={draft.name} onChange={(e) => setDraft({ ...draft, name: e.target.value })} placeholder="Appui sur le bouton → photo" />
         <ErrorText message={errors.name} />
       </label>
 
