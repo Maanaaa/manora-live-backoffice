@@ -9,7 +9,10 @@ Sentry.init({
   dsn: import.meta.env.VITE_SENTRY_DSN || DEFAULT_SENTRY_DSN,
   environment,
   enabled: environment !== 'development',
-  integrations: [Sentry.browserTracingIntegration()],
+  integrations: [
+    Sentry.browserTracingIntegration(),
+    Sentry.consoleLoggingIntegration({ levels: ['warn', 'error'] }),
+  ],
   tracesSampleRate: 0.1,
   // Transactions classiques : GlitchTip traite les transactions, pas les spans envoyés en continu (mode « stream » par défaut).
   traceLifecycle: 'static',
