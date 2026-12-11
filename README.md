@@ -71,6 +71,10 @@ Pour construire l'image en local :
 docker compose up -d --build   # http://127.0.0.1:10016
 ```
 
+## Suivi des erreurs
+
+Les erreurs du navigateur partent dans GlitchTip (`https://monitor.theo-manya.fr`, SDK `@sentry/react`), sans adresse IP, utilisateur, cookies ni paramètres d'URL. Rien n'est envoyé en local (`localhost`, adresses privées). Détails dans l'[ADR 0006](docs/adr/0006-suivi-des-erreurs.md).
+
 ## Usage de l'IA
 
 Claude Code (Anthropic) a servi d'assistant de développement et de rédaction sur ce dépôt. Les décisions, les choix techniques et la validation du code et des documents sont ceux de l'auteur. Aucun secret (clé d'API, mot de passe, jeton) n'a été communiqué à l'outil.
